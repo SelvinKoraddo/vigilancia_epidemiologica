@@ -7,8 +7,8 @@ import pymysql
 from sqlalchemy import create_engine
 
 # Configuración de conexión a MySQL 
-DB_USER = "tu_user"
-DB_PASS = "tu_password"
+DB_USER = "user"
+DB_PASS = "password"
 DB_HOST = "localhost"
 DB_PORT = 3306
 DB_NAME = "vigilancia_hospitalaria"
@@ -38,7 +38,11 @@ catalogo_cie10 = {
     "Diarrea y gastroenteritis": "A09",
     "Infección aguda de vías respiratorias": "J06.9"
 }
-df["codigo_cie10"] = df["codigo_cie10"].fillna(df["diagnostico"].map(catalogo_cie10))
+# Sobrescribe tanto nulos como códigos cruzados/erróneos
+df["codigo_cie10"] = df["diagnostico"].map(catalogo_cie10).fillna(df["codigo_cie10"])
+
+# Verificación rápida: cada diagnóstico debe tener un único código CIE-10
+print(df.groupby(["codigo_cie10", "diagnostico"]).size())
 
 # 5. Estandarizar sexo y depurar edades inválidas
 mapa_sexo = {"M": "Masculino", "Masculino": "Masculino", "F": "Femenino", "femenino": "Femenino"}

@@ -1,605 +1,491 @@
 departamento,codigo_cie10,diagnostico,anio_epi,semana_epi,casos,p25_exito,p50_seguridad,p75_alarma,zona_epidemiologica
-San Salvador,A09,Dengue sin signos de alarma,2026,1,2,1.25,1.5,1.75,Brote
-San Salvador,A09,Dengue sin signos de alarma,2026,4,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,5,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,6,2,1.25,1.5,1.75,Brote
-San Salvador,A09,Dengue sin signos de alarma,2026,10,1,1.25,1.5,1.75,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,11,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,12,2,1.0,1.0,1.0,Brote
-San Salvador,A09,Dengue sin signos de alarma,2026,17,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,19,2,1.0,1.0,2.0,Alarma
-San Salvador,A09,Dengue sin signos de alarma,2026,22,2,,,,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,25,1,,,,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,26,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,27,1,,,,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,30,2,1.0,1.0,1.0,Brote
-San Salvador,A09,Dengue sin signos de alarma,2026,31,2,,,,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,34,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,35,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,36,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,39,1,1.0,1.0,1.5,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,43,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,46,1,,,,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,47,1,1.0,1.0,1.0,Éxito
-San Salvador,A09,Dengue sin signos de alarma,2026,49,1,1.25,1.5,1.75,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,1,32,25.0,27.5,28.25,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,2,27,18.75,23.5,28.25,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,3,28,22.0,24.0,26.25,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,4,17,22.75,24.5,25.25,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,5,20,20.5,21.5,22.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,6,29,17.5,20.0,21.0,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,7,18,24.5,25.5,26.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,8,27,19.25,20.5,21.75,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,9,26,23.25,25.5,28.25,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,10,22,22.5,25.0,28.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,11,14,23.75,27.0,28.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,12,27,13.75,19.5,25.5,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,13,31,21.0,22.0,22.5,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,14,24,23.5,24.5,25.75,Seguridad
-San Salvador,A09,Diarrea y gastroenteritis,2026,15,13,22.75,24.5,27.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,16,21,24.0,26.5,27.75,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,17,31,18.75,23.0,28.0,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,18,22,20.75,21.5,22.75,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,19,28,25.0,27.0,29.0,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,20,28,18.75,22.0,26.0,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,21,23,19.25,21.5,23.0,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,22,26,19.75,22.0,24.5,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,23,30,20.0,20.5,21.75,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,24,25,18.75,24.0,29.0,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,25,19,23.0,27.0,28.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,26,18,17.5,20.5,24.25,Seguridad
-San Salvador,A09,Diarrea y gastroenteritis,2026,27,22,18.0,19.5,20.5,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,28,24,20.75,22.5,23.25,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,29,22,23.5,25.0,29.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,30,17,21.75,23.5,27.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,31,19,19.75,23.5,27.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,32,13,23.75,25.0,27.25,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,33,18,21.5,23.5,24.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,34,22,22.0,24.0,26.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,35,22,22.0,25.0,28.25,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,36,22,21.5,25.0,26.75,Seguridad
-San Salvador,A09,Diarrea y gastroenteritis,2026,37,22,23.0,26.0,28.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,38,23,20.75,26.0,31.5,Seguridad
-San Salvador,A09,Diarrea y gastroenteritis,2026,39,28,22.25,23.5,24.5,Brote
-San Salvador,A09,Diarrea y gastroenteritis,2026,40,23,19.0,20.0,24.0,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,41,24,20.75,23.5,26.75,Alarma
-San Salvador,A09,Diarrea y gastroenteritis,2026,42,11,14.75,15.0,17.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,43,24,25.0,26.5,28.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,44,24,24.0,25.5,26.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,45,24,25.0,27.0,28.5,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,46,9,19.0,23.0,27.0,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,47,8,21.0,21.0,21.75,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,48,5,18.25,21.0,23.75,Éxito
-San Salvador,A09,Diarrea y gastroenteritis,2026,49,16,24.5,25.5,26.75,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,1,22,23.25,26.0,27.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,2,36,19.25,23.0,27.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,3,36,21.75,24.0,25.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,4,18,19.75,21.0,22.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,5,22,22.5,23.0,24.0,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,6,12,17.75,21.0,24.5,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,7,36,20.75,23.5,25.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,8,16,19.0,20.5,23.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,9,19,19.75,24.5,29.5,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,10,21,22.5,24.5,26.5,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,11,42,21.5,22.0,22.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,12,24,18.5,21.0,23.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,13,15,18.25,20.0,21.5,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,14,33,27.0,27.5,28.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,15,34,22.0,24.0,26.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,16,20,23.25,24.0,25.0,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,17,15,23.75,24.5,25.0,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,18,16,19.0,20.0,22.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,19,28,17.5,18.0,19.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,20,38,19.5,21.5,24.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,21,23,26.25,28.5,29.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,22,20,18.25,22.0,26.25,Seguridad
-San Salvador,A90,Dengue sin signos de alarma,2026,23,22,20.0,24.5,29.75,Seguridad
-San Salvador,A90,Dengue sin signos de alarma,2026,24,31,23.75,26.5,29.5,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,25,30,21.25,23.5,25.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,26,22,17.75,20.0,21.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,27,24,20.25,22.5,24.5,Alarma
-San Salvador,A90,Dengue sin signos de alarma,2026,28,31,21.0,22.0,24.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,29,27,19.5,21.0,23.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,30,23,26.0,30.0,35.75,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,31,23,17.0,23.0,27.25,Seguridad
-San Salvador,A90,Dengue sin signos de alarma,2026,32,17,21.25,23.0,24.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,33,35,20.5,23.5,26.5,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,34,24,21.25,24.0,25.5,Seguridad
-San Salvador,A90,Dengue sin signos de alarma,2026,35,27,21.0,22.5,23.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,36,26,21.75,25.5,29.0,Alarma
-San Salvador,A90,Dengue sin signos de alarma,2026,37,26,18.0,19.5,22.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,38,30,22.0,23.0,25.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,39,23,18.75,20.5,22.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,40,26,18.25,22.5,24.5,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,41,35,21.5,24.5,27.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,42,21,22.25,23.5,25.25,Éxito
-San Salvador,A90,Dengue sin signos de alarma,2026,43,27,17.75,19.5,21.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,44,27,19.75,20.0,21.5,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,45,31,20.5,22.0,23.25,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,46,51,21.5,23.5,25.5,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,47,85,19.25,20.5,22.75,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,48,78,20.5,21.0,21.0,Brote
-San Salvador,A90,Dengue sin signos de alarma,2026,49,34,18.0,21.0,24.0,Brote
-San Salvador,A91,Dengue grave,2026,1,26,25.0,27.5,29.75,Seguridad
-San Salvador,A91,Dengue grave,2026,2,28,23.75,25.5,28.0,Alarma
-San Salvador,A91,Dengue grave,2026,3,13,22.25,27.0,30.75,Éxito
-San Salvador,A91,Dengue grave,2026,4,16,15.0,19.0,23.5,Seguridad
-San Salvador,A91,Dengue grave,2026,5,25,24.5,28.5,32.25,Seguridad
-San Salvador,A91,Dengue grave,2026,6,26,20.75,21.0,21.5,Brote
-San Salvador,A91,Dengue grave,2026,7,21,17.0,19.0,20.5,Brote
-San Salvador,A91,Dengue grave,2026,8,26,24.5,25.0,25.25,Brote
-San Salvador,A91,Dengue grave,2026,9,21,19.75,21.0,23.25,Seguridad
-San Salvador,A91,Dengue grave,2026,10,20,18.75,20.0,21.0,Seguridad
-San Salvador,A91,Dengue grave,2026,11,20,23.0,23.5,26.75,Éxito
-San Salvador,A91,Dengue grave,2026,12,21,20.0,23.0,25.75,Seguridad
-San Salvador,A91,Dengue grave,2026,13,23,22.5,25.0,27.25,Seguridad
-San Salvador,A91,Dengue grave,2026,14,22,20.5,23.0,24.75,Seguridad
-San Salvador,A91,Dengue grave,2026,15,17,18.25,19.5,21.25,Éxito
-San Salvador,A91,Dengue grave,2026,16,24,21.75,24.0,27.0,Seguridad
-San Salvador,A91,Dengue grave,2026,17,24,22.0,24.0,27.5,Seguridad
-San Salvador,A91,Dengue grave,2026,18,27,24.25,27.5,29.5,Seguridad
-San Salvador,A91,Dengue grave,2026,19,18,21.0,24.5,27.0,Éxito
-San Salvador,A91,Dengue grave,2026,20,17,20.0,21.0,22.25,Éxito
-San Salvador,A91,Dengue grave,2026,21,14,27.5,29.0,30.5,Éxito
-San Salvador,A91,Dengue grave,2026,22,20,18.0,19.5,22.75,Alarma
-San Salvador,A91,Dengue grave,2026,23,19,19.25,20.0,21.75,Éxito
-San Salvador,A91,Dengue grave,2026,24,19,22.75,26.0,28.0,Éxito
-San Salvador,A91,Dengue grave,2026,25,21,22.5,26.0,29.5,Éxito
-San Salvador,A91,Dengue grave,2026,26,25,18.5,19.5,21.5,Brote
-San Salvador,A91,Dengue grave,2026,27,20,22.75,24.5,27.0,Éxito
-San Salvador,A91,Dengue grave,2026,28,20,23.5,28.0,30.0,Éxito
-San Salvador,A91,Dengue grave,2026,29,20,13.75,17.5,24.0,Alarma
-San Salvador,A91,Dengue grave,2026,30,23,17.0,20.0,22.5,Brote
-San Salvador,A91,Dengue grave,2026,31,25,24.25,26.0,27.5,Seguridad
-San Salvador,A91,Dengue grave,2026,32,26,20.75,22.0,23.25,Brote
-San Salvador,A91,Dengue grave,2026,33,20,21.75,25.5,29.0,Éxito
-San Salvador,A91,Dengue grave,2026,34,28,14.75,20.5,26.0,Brote
-San Salvador,A91,Dengue grave,2026,35,30,17.75,21.5,25.5,Brote
-San Salvador,A91,Dengue grave,2026,36,25,16.0,21.0,26.25,Alarma
-San Salvador,A91,Dengue grave,2026,37,22,19.5,21.5,24.25,Alarma
-San Salvador,A91,Dengue grave,2026,38,23,18.25,22.0,26.25,Alarma
-San Salvador,A91,Dengue grave,2026,39,24,17.5,19.0,20.5,Brote
-San Salvador,A91,Dengue grave,2026,40,24,21.0,21.0,22.75,Brote
-San Salvador,A91,Dengue grave,2026,41,21,23.0,24.5,27.0,Éxito
-San Salvador,A91,Dengue grave,2026,42,17,14.75,20.0,25.5,Seguridad
-San Salvador,A91,Dengue grave,2026,43,17,19.25,22.5,24.25,Éxito
-San Salvador,A91,Dengue grave,2026,44,24,21.5,25.0,28.25,Seguridad
-San Salvador,A91,Dengue grave,2026,45,24,26.0,26.5,28.25,Éxito
-San Salvador,A91,Dengue grave,2026,46,14,19.5,23.5,27.25,Éxito
-San Salvador,A91,Dengue grave,2026,47,8,12.75,17.0,23.5,Éxito
-San Salvador,A91,Dengue grave,2026,48,4,20.5,22.5,24.5,Éxito
-San Salvador,A91,Dengue grave,2026,49,18,20.0,20.0,20.75,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,2,1,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,3,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,4,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,5,1,1.25,1.5,1.75,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,6,1,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,8,1,1.0,1.0,1.5,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,9,1,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,10,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,11,1,1.0,1.0,1.5,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,14,2,1.0,1.0,1.0,Brote
-San Salvador,A91,Dengue sin signos de alarma,2026,18,1,2.0,2.0,2.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,20,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,21,2,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,24,1,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,25,1,2.0,2.0,2.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,30,1,1.25,1.5,1.75,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,32,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,36,1,2.0,2.0,2.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,37,1,,,,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,38,1,1.5,2.0,2.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,44,1,1.0,1.0,1.0,Éxito
-San Salvador,A91,Dengue sin signos de alarma,2026,45,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,5,1,1.25,1.5,1.75,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,6,2,,,,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,7,2,,,,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,12,2,,,,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,13,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,17,1,,,,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,21,1,,,,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,29,2,1.0,1.0,1.0,Brote
-San Salvador,J06.9,Dengue sin signos de alarma,2026,30,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,32,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,34,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,35,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,38,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,39,1,1.0,1.0,1.0,Éxito
-San Salvador,J06.9,Dengue sin signos de alarma,2026,49,1,1.25,1.5,1.75,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,1,32,22.25,25.5,28.0,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,2,31,20.0,22.5,25.0,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,3,21,21.75,24.0,25.75,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,4,21,19.25,20.5,24.25,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,5,22,23.0,24.0,25.75,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,6,25,16.75,21.5,24.5,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,7,13,17.5,18.5,19.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,8,19,23.5,24.5,25.0,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,9,28,23.25,24.0,25.0,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,10,18,21.0,24.5,28.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,11,14,24.0,25.0,25.75,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,12,14,20.0,23.0,25.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,13,31,23.75,25.0,26.5,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,14,21,20.5,24.0,27.25,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,15,20,24.0,27.0,29.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,16,23,20.75,25.0,28.5,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,17,20,21.75,23.5,26.0,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,18,23,19.0,20.0,22.25,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,19,19,23.75,24.5,26.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,20,24,21.5,23.5,26.25,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,21,22,26.5,27.5,28.75,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,22,19,20.25,24.0,28.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,23,27,20.75,23.0,26.0,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,24,19,16.5,17.5,19.0,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,25,23,21.75,22.5,24.0,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,26,22,19.5,24.0,27.5,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,27,16,21.0,23.5,26.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,28,14,16.75,21.5,25.0,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,29,22,21.75,25.0,28.5,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,30,28,21.5,23.0,24.25,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,31,21,19.0,19.5,22.0,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,32,21,20.0,23.0,26.25,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,33,18,19.5,20.5,21.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,34,40,19.75,20.5,21.5,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,35,25,23.0,24.5,26.25,Alarma
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,36,21,19.25,22.0,24.5,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,37,21,17.75,23.0,28.0,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,38,18,24.75,25.5,26.0,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,39,20,19.25,24.5,30.0,Seguridad
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,40,23,24.75,27.0,28.0,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,41,14,17.75,21.5,25.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,42,22,13.75,15.5,16.75,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,43,20,24.75,26.5,28.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,44,27,20.5,22.0,23.25,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,45,24,20.5,22.5,23.25,Brote
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,46,17,18.5,22.5,27.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,47,12,19.0,20.0,21.5,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,48,10,24.5,26.5,28.25,Éxito
-San Salvador,J06.9,Infección aguda de vías respiratorias,2026,49,25,22.5,25.0,26.75,Seguridad
-San Salvador,J18.9,Dengue sin signos de alarma,2026,2,2,1.5,2.0,2.5,Seguridad
-San Salvador,J18.9,Dengue sin signos de alarma,2026,3,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,4,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,7,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,16,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,17,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,19,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,25,2,,,,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,27,1,1.25,1.5,1.75,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,34,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,37,1,1.25,1.5,1.75,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,38,3,1.0,1.0,1.0,Brote
-San Salvador,J18.9,Dengue sin signos de alarma,2026,39,1,1.0,1.0,1.0,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,40,1,,,,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,43,1,,,,Éxito
-San Salvador,J18.9,Dengue sin signos de alarma,2026,48,1,1.25,1.5,1.75,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,1,13,18.75,20.5,22.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,2,13,20.0,21.0,22.0,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,3,22,17.5,20.5,25.25,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,4,29,25.5,27.0,28.5,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,5,24,22.0,26.0,30.25,Seguridad
-San Salvador,J18.9,"Neumonía, no especificada",2026,6,21,20.75,24.0,25.5,Seguridad
-San Salvador,J18.9,"Neumonía, no especificada",2026,7,16,20.0,21.0,22.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,8,25,15.75,17.5,20.0,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,9,23,17.75,21.0,23.25,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,10,20,17.25,19.0,21.0,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,11,20,20.5,22.0,24.0,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,12,29,21.75,23.5,26.25,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,13,22,22.25,24.0,25.0,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,14,17,20.25,25.0,28.75,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,15,19,21.0,21.5,22.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,16,13,21.75,22.5,23.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,17,25,21.75,25.0,27.0,Seguridad
-San Salvador,J18.9,"Neumonía, no especificada",2026,18,23,24.75,27.0,30.0,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,19,29,21.0,25.0,28.75,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,20,19,23.5,24.0,24.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,21,24,20.25,22.0,22.5,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,22,25,17.5,20.0,22.75,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,23,12,19.75,21.5,22.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,24,23,18.0,21.5,26.0,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,25,15,18.5,25.5,30.75,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,26,30,24.75,26.5,27.25,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,27,16,23.25,27.0,29.25,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,28,14,19.75,21.0,25.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,29,18,18.5,19.5,20.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,30,15,21.25,23.0,23.75,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,31,26,18.25,20.5,24.0,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,32,31,20.0,24.0,26.5,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,33,24,24.5,25.0,25.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,34,29,18.75,19.5,20.75,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,35,23,19.0,20.0,23.75,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,36,24,19.75,21.5,24.0,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,37,23,20.75,23.0,23.0,Seguridad
-San Salvador,J18.9,"Neumonía, no especificada",2026,38,21,21.25,25.0,28.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,39,20,20.75,21.5,23.0,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,40,30,21.75,23.0,25.75,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,41,24,20.5,23.5,27.25,Alarma
-San Salvador,J18.9,"Neumonía, no especificada",2026,42,24,21.5,24.0,25.5,Seguridad
-San Salvador,J18.9,"Neumonía, no especificada",2026,43,24,16.0,17.0,19.25,Brote
-San Salvador,J18.9,"Neumonía, no especificada",2026,44,20,20.25,22.0,23.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,45,18,23.25,25.0,27.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,46,5,15.75,17.0,18.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,47,6,19.0,21.0,22.75,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,48,11,21.25,22.5,25.5,Éxito
-San Salvador,J18.9,"Neumonía, no especificada",2026,49,16,15.5,18.0,21.5,Seguridad
-Santa Ana,A09,Dengue sin signos de alarma,2026,2,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,3,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,5,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,8,2,,,,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,12,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,17,1,,,,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,19,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,20,1,,,,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,24,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,25,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,30,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,40,1,,,,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,42,1,,,,Éxito
-Santa Ana,A09,Dengue sin signos de alarma,2026,47,1,1.0,1.0,1.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,1,7,10.0,11.0,11.5,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,2,10,9.75,13.0,17.0,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,3,10,10.0,11.5,13.5,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,4,15,8.25,9.5,10.75,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,5,14,13.0,13.5,14.0,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,6,10,7.0,9.5,15.0,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,7,9,11.25,14.0,16.75,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,8,15,9.5,10.5,12.5,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,9,12,9.0,11.0,12.5,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,10,9,13.75,15.0,16.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,11,13,8.0,8.0,8.5,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,12,9,8.5,9.0,9.25,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,13,16,10.5,13.5,15.25,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,14,8,7.75,9.5,10.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,15,11,10.75,11.5,12.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,16,12,7.25,9.0,11.5,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,17,9,10.0,11.5,12.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,18,10,9.0,11.0,12.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,19,12,6.0,8.0,12.5,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,20,12,10.0,12.0,14.25,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,21,9,10.75,11.5,13.5,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,22,6,9.0,11.0,12.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,23,7,10.0,11.5,13.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,24,18,8.0,11.5,14.25,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,25,10,9.5,10.5,11.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,26,11,11.0,13.0,14.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,27,9,9.5,11.5,13.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,28,8,10.0,11.0,12.75,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,29,6,9.0,10.0,11.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,30,8,10.5,11.0,12.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,31,7,12.0,14.5,15.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,32,12,8.0,9.0,10.25,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,33,8,8.25,9.5,12.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,34,19,11.0,12.0,13.25,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,35,11,10.75,11.5,12.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,36,16,9.0,9.0,10.75,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,37,11,9.25,11.0,12.5,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,38,15,12.75,14.0,15.75,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,39,17,5.75,7.5,11.0,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,40,16,9.75,12.0,13.75,Brote
-Santa Ana,A09,Diarrea y gastroenteritis,2026,41,11,8.5,10.0,11.0,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,42,8,8.25,9.5,10.25,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,43,10,12.25,13.0,13.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,44,15,13.5,15.5,16.25,Seguridad
-Santa Ana,A09,Diarrea y gastroenteritis,2026,45,11,7.5,9.5,11.25,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,46,12,10.75,11.0,12.5,Alarma
-Santa Ana,A09,Diarrea y gastroenteritis,2026,47,9,10.75,11.0,12.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,48,9,10.0,12.0,13.0,Éxito
-Santa Ana,A09,Diarrea y gastroenteritis,2026,49,13,10.75,13.0,15.25,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,1,7,9.75,10.5,11.5,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,2,11,9.5,11.0,12.75,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,3,6,10.5,12.5,14.0,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,4,11,11.75,12.0,13.75,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,5,14,12.0,12.5,13.25,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,6,10,9.5,11.5,14.25,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,7,8,8.75,9.5,10.0,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,8,9,9.5,10.5,11.75,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,9,6,12.5,13.0,14.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,10,9,11.25,13.0,13.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,11,18,14.5,15.0,15.25,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,12,10,7.75,10.0,11.5,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,13,13,14.5,15.0,15.5,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,14,17,9.25,10.5,11.0,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,15,13,11.5,13.5,15.0,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,16,11,11.5,12.5,13.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,17,17,10.25,11.5,12.25,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,18,8,9.75,11.0,12.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,19,13,11.75,13.0,14.25,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,20,15,7.5,9.5,11.25,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,21,5,8.75,10.5,12.0,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,22,8,8.75,9.0,9.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,23,14,12.5,13.5,14.75,Alarma
-Santa Ana,A90,Dengue sin signos de alarma,2026,24,14,13.25,14.0,14.5,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,25,19,8.0,10.5,13.0,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,26,8,11.25,12.5,15.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,27,8,10.75,12.5,13.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,28,10,8.0,8.5,11.75,Alarma
-Santa Ana,A90,Dengue sin signos de alarma,2026,29,7,10.75,13.0,13.0,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,30,11,10.75,12.5,14.25,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,31,12,7.25,10.5,13.25,Alarma
-Santa Ana,A90,Dengue sin signos de alarma,2026,32,7,11.0,13.0,14.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,33,7,8.5,9.5,10.75,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,34,10,10.25,11.5,12.5,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,35,20,9.5,11.0,12.0,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,36,12,9.0,9.0,11.25,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,37,10,6.5,7.0,11.75,Alarma
-Santa Ana,A90,Dengue sin signos de alarma,2026,38,15,10.5,11.5,12.0,Brote
-Santa Ana,A90,Dengue sin signos de alarma,2026,39,10,8.25,11.0,13.5,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,40,10,9.25,11.0,12.0,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,41,15,13.75,15.0,16.25,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,42,7,8.75,9.5,10.75,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,43,4,8.75,9.5,11.5,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,44,15,9.75,10.5,12.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,1,32,19.0,27.0,28.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,2,27,18.0,19.0,28.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,3,28,22.0,22.0,26.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,4,17,19.0,24.0,25.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,5,20,19.0,21.0,22.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,6,29,13.0,19.0,21.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,7,18,23.0,25.0,26.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,8,27,17.0,20.0,21.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,9,26,21.0,24.0,27.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,10,22,18.0,24.0,26.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,11,14,17.0,26.0,28.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,12,27,13.0,14.0,25.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,13,31,18.0,22.0,22.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,14,24,22.0,24.0,25.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,15,13,22.0,23.0,26.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,16,21,18.0,26.0,27.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,17,31,18.0,19.0,27.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,18,22,20.0,21.0,22.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,19,28,22.0,26.0,28.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,20,28,18.0,19.0,25.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,21,23,14.0,21.0,22.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,22,26,19.0,20.0,24.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,23,30,20.0,20.0,21.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,24,25,18.0,19.0,29.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,25,19,14.0,26.0,28.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,26,18,16.0,18.0,23.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,27,22,15.0,19.0,20.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,28,24,17.0,22.0,23.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,29,22,22.0,24.0,26.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,30,17,21.0,22.0,25.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,31,19,13.0,22.0,25.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,32,13,23.0,24.0,26.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,33,18,17.0,23.0,24.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,34,22,22.0,22.0,26.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,35,22,22.0,22.0,28.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,36,22,14.0,24.0,26.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,37,22,17.0,25.0,27.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,38,23,20.0,21.0,31.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,39,28,20.0,23.0,24.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,40,23,19.0,19.0,21.0,Brote
+San Salvador,A09,Diarrea y gastroenteritis,2026,41,24,20.0,21.0,26.0,Alarma
+San Salvador,A09,Diarrea y gastroenteritis,2026,42,11,14.0,15.0,15.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,43,24,22.0,26.0,27.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,44,24,21.0,25.0,26.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,45,24,22.0,26.0,28.0,Seguridad
+San Salvador,A09,Diarrea y gastroenteritis,2026,46,9,19.0,19.0,27.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,47,8,21.0,21.0,21.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,48,5,16.0,19.0,23.0,Éxito
+San Salvador,A09,Diarrea y gastroenteritis,2026,49,16,23.0,25.0,26.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,1,24,20.0,26.0,28.0,Seguridad
+San Salvador,A90,Dengue sin signos de alarma,2026,2,39,19.0,24.0,29.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,3,38,21.0,26.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,4,21,21.0,23.0,23.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,5,25,22.0,24.0,26.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,6,17,19.0,19.0,25.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,7,39,20.0,23.0,28.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,8,17,20.0,22.0,26.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,9,20,21.0,21.0,31.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,10,23,24.0,25.0,31.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,11,44,22.0,24.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,12,28,15.0,22.0,24.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,13,16,20.0,21.0,21.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,14,35,28.0,28.0,29.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,15,34,22.0,25.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,16,21,23.0,25.0,27.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,17,18,25.0,25.0,27.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,18,17,19.0,19.0,24.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,19,31,20.0,21.0,22.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,20,39,19.0,23.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,21,26,24.0,29.0,30.0,Seguridad
+San Salvador,A90,Dengue sin signos de alarma,2026,22,22,16.0,20.0,26.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,23,22,20.0,21.0,32.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,24,32,24.0,25.0,30.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,25,34,17.0,25.0,25.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,26,23,15.0,20.0,24.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,27,26,18.0,21.0,26.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,28,31,20.0,23.0,23.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,29,29,19.0,21.0,24.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,30,27,27.0,30.0,35.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,31,25,13.0,20.0,30.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,32,19,19.0,22.0,26.0,Éxito
+San Salvador,A90,Dengue sin signos de alarma,2026,33,35,21.0,22.0,28.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,34,27,16.0,24.0,28.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,35,29,19.0,23.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,36,28,22.0,22.0,31.0,Alarma
+San Salvador,A90,Dengue sin signos de alarma,2026,37,28,19.0,21.0,22.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,38,35,23.0,25.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,39,26,17.0,21.0,24.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,40,27,8.0,23.0,23.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,41,35,20.0,23.0,27.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,42,21,20.0,23.0,26.0,Seguridad
+San Salvador,A90,Dengue sin signos de alarma,2026,43,29,18.0,18.0,23.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,44,28,19.0,22.0,24.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,45,32,19.0,22.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,46,52,22.0,24.0,26.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,47,86,19.0,23.0,24.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,48,79,22.0,22.0,23.0,Brote
+San Salvador,A90,Dengue sin signos de alarma,2026,49,36,19.0,20.0,25.0,Brote
+San Salvador,A91,Dengue grave,2026,1,26,22.0,26.0,29.0,Seguridad
+San Salvador,A91,Dengue grave,2026,2,28,23.0,24.0,27.0,Brote
+San Salvador,A91,Dengue grave,2026,3,13,17.0,24.0,30.0,Éxito
+San Salvador,A91,Dengue grave,2026,4,16,15.0,15.0,23.0,Alarma
+San Salvador,A91,Dengue grave,2026,5,25,23.0,25.0,32.0,Seguridad
+San Salvador,A91,Dengue grave,2026,6,26,20.0,21.0,21.0,Brote
+San Salvador,A91,Dengue grave,2026,7,21,14.0,18.0,20.0,Brote
+San Salvador,A91,Dengue grave,2026,8,26,23.0,25.0,25.0,Brote
+San Salvador,A91,Dengue grave,2026,9,21,16.0,21.0,21.0,Seguridad
+San Salvador,A91,Dengue grave,2026,10,20,18.0,19.0,21.0,Alarma
+San Salvador,A91,Dengue grave,2026,11,20,23.0,23.0,24.0,Éxito
+San Salvador,A91,Dengue grave,2026,12,21,17.0,21.0,25.0,Seguridad
+San Salvador,A91,Dengue grave,2026,13,23,18.0,24.0,26.0,Seguridad
+San Salvador,A91,Dengue grave,2026,14,22,16.0,22.0,24.0,Seguridad
+San Salvador,A91,Dengue grave,2026,15,17,16.0,19.0,20.0,Seguridad
+San Salvador,A91,Dengue grave,2026,16,24,21.0,22.0,26.0,Alarma
+San Salvador,A91,Dengue grave,2026,17,24,22.0,22.0,26.0,Alarma
+San Salvador,A91,Dengue grave,2026,18,27,19.0,26.0,29.0,Alarma
+San Salvador,A91,Dengue grave,2026,19,18,15.0,23.0,26.0,Seguridad
+San Salvador,A91,Dengue grave,2026,20,17,20.0,20.0,22.0,Éxito
+San Salvador,A91,Dengue grave,2026,21,14,26.0,28.0,30.0,Éxito
+San Salvador,A91,Dengue grave,2026,22,20,15.0,19.0,20.0,Alarma
+San Salvador,A91,Dengue grave,2026,23,19,17.0,20.0,20.0,Seguridad
+San Salvador,A91,Dengue grave,2026,24,19,19.0,24.0,28.0,Éxito
+San Salvador,A91,Dengue grave,2026,25,21,21.0,23.0,29.0,Éxito
+San Salvador,A91,Dengue grave,2026,26,25,17.0,19.0,20.0,Brote
+San Salvador,A91,Dengue grave,2026,27,20,19.0,24.0,25.0,Seguridad
+San Salvador,A91,Dengue grave,2026,28,20,16.0,26.0,30.0,Seguridad
+San Salvador,A91,Dengue grave,2026,29,20,13.0,14.0,21.0,Alarma
+San Salvador,A91,Dengue grave,2026,30,23,14.0,18.0,22.0,Brote
+San Salvador,A91,Dengue grave,2026,31,25,22.0,25.0,27.0,Seguridad
+San Salvador,A91,Dengue grave,2026,32,26,20.0,21.0,23.0,Brote
+San Salvador,A91,Dengue grave,2026,33,20,21.0,22.0,29.0,Éxito
+San Salvador,A91,Dengue grave,2026,34,28,11.0,16.0,25.0,Brote
+San Salvador,A91,Dengue grave,2026,35,30,14.0,19.0,24.0,Brote
+San Salvador,A91,Dengue grave,2026,36,25,16.0,16.0,26.0,Alarma
+San Salvador,A91,Dengue grave,2026,37,22,18.0,20.0,23.0,Alarma
+San Salvador,A91,Dengue grave,2026,38,23,16.0,19.0,25.0,Alarma
+San Salvador,A91,Dengue grave,2026,39,24,16.0,18.0,20.0,Brote
+San Salvador,A91,Dengue grave,2026,40,24,21.0,21.0,21.0,Brote
+San Salvador,A91,Dengue grave,2026,41,21,20.0,24.0,25.0,Seguridad
+San Salvador,A91,Dengue grave,2026,42,17,14.0,15.0,25.0,Alarma
+San Salvador,A91,Dengue grave,2026,43,17,14.0,21.0,24.0,Seguridad
+San Salvador,A91,Dengue grave,2026,44,24,20.0,22.0,28.0,Alarma
+San Salvador,A91,Dengue grave,2026,45,24,26.0,26.0,27.0,Éxito
+San Salvador,A91,Dengue grave,2026,46,14,18.0,20.0,27.0,Éxito
+San Salvador,A91,Dengue grave,2026,47,8,12.0,13.0,21.0,Éxito
+San Salvador,A91,Dengue grave,2026,48,4,19.0,21.0,24.0,Éxito
+San Salvador,A91,Dengue grave,2026,49,18,20.0,20.0,20.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,1,32,20.0,23.0,28.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,2,31,14.0,22.0,23.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,3,21,18.0,23.0,25.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,4,21,17.0,20.0,21.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,5,22,23.0,23.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,6,25,10.0,19.0,24.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,7,13,16.0,18.0,19.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,8,19,22.0,24.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,9,28,21.0,24.0,24.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,10,18,21.0,21.0,28.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,11,14,21.0,25.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,12,14,17.0,21.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,13,31,23.0,24.0,26.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,14,21,19.0,21.0,27.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,15,20,21.0,25.0,29.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,16,23,17.0,22.0,28.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,17,20,21.0,22.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,18,23,19.0,19.0,21.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,19,19,23.0,24.0,25.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,20,24,20.0,22.0,25.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,21,22,25.0,27.0,28.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,22,19,15.0,22.0,26.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,23,27,20.0,21.0,25.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,24,19,15.0,17.0,18.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,25,23,21.0,22.0,23.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,26,22,12.0,22.0,26.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,27,16,15.0,23.0,24.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,28,14,13.0,18.0,25.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,29,22,21.0,22.0,28.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,30,28,20.0,22.0,24.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,31,21,19.0,19.0,20.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,32,21,17.0,21.0,25.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,33,18,18.0,20.0,21.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,34,40,19.0,20.0,21.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,35,25,23.0,23.0,26.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,36,21,17.0,20.0,24.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,37,21,17.0,18.0,28.0,Alarma
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,38,18,24.0,25.0,26.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,39,20,17.0,20.0,29.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,40,23,21.0,26.0,28.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,41,14,14.0,19.0,24.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,42,22,10.0,15.0,16.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,43,20,24.0,25.0,28.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,44,27,19.0,21.0,23.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,45,24,16.0,22.0,23.0,Brote
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,46,17,14.0,20.0,25.0,Seguridad
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,47,12,19.0,19.0,21.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,48,10,23.0,25.0,28.0,Éxito
+San Salvador,J06.9,Infección aguda de vías respiratorias,2026,49,25,18.0,24.0,26.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,1,13,18.0,19.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,2,13,20.0,20.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,3,22,16.0,18.0,23.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,4,29,24.0,26.0,28.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,5,24,22.0,22.0,30.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,6,21,14.0,23.0,25.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,7,16,20.0,20.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,8,25,15.0,16.0,19.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,9,23,11.0,20.0,22.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,10,20,15.0,18.0,20.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,11,20,19.0,21.0,23.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,12,29,18.0,23.0,24.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,13,22,17.0,24.0,24.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,14,17,15.0,22.0,28.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,15,19,21.0,21.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,16,13,21.0,22.0,23.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,17,25,18.0,23.0,27.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,18,23,24.0,25.0,29.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,19,29,18.0,22.0,28.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,20,19,22.0,24.0,24.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,21,24,15.0,22.0,22.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,22,25,16.0,18.0,22.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,23,12,16.0,21.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,24,23,18.0,18.0,25.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,25,15,11.0,21.0,30.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,26,30,21.0,26.0,27.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,27,16,15.0,26.0,28.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,28,14,19.0,20.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,29,18,17.0,19.0,20.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,30,15,16.0,23.0,23.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,31,26,16.0,19.0,22.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,32,31,14.0,22.0,26.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,33,24,23.0,25.0,25.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,34,29,18.0,19.0,20.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,35,23,19.0,19.0,21.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,36,24,16.0,21.0,22.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,37,23,14.0,23.0,23.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,38,21,19.0,22.0,28.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,39,20,20.0,21.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,40,30,21.0,22.0,24.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,41,24,19.0,21.0,26.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,42,24,17.0,23.0,25.0,Alarma
+San Salvador,J18.9,"Neumonía, no especificada",2026,43,24,16.0,16.0,18.0,Brote
+San Salvador,J18.9,"Neumonía, no especificada",2026,44,20,18.0,21.0,23.0,Seguridad
+San Salvador,J18.9,"Neumonía, no especificada",2026,45,18,21.0,24.0,26.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,46,5,15.0,16.0,18.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,47,6,16.0,20.0,22.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,48,11,19.0,22.0,23.0,Éxito
+San Salvador,J18.9,"Neumonía, no especificada",2026,49,16,14.0,16.0,20.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,1,7,7.0,11.0,11.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,2,10,9.0,10.0,16.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,3,10,10.0,10.0,13.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,4,15,6.0,9.0,10.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,5,14,13.0,13.0,14.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,6,10,7.0,7.0,12.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,7,9,6.0,13.0,15.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,8,15,8.0,10.0,11.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,9,12,6.0,10.0,12.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,10,9,13.0,14.0,16.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,11,13,8.0,8.0,8.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,12,9,7.0,9.0,9.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,13,16,6.0,12.0,15.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,14,8,4.0,9.0,10.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,15,11,10.0,11.0,12.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,16,12,5.0,8.0,10.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,17,9,7.0,11.0,12.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,18,10,6.0,10.0,12.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,19,12,6.0,6.0,10.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,20,12,7.0,11.0,13.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,21,9,10.0,11.0,12.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,22,6,6.0,10.0,12.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,23,7,7.0,11.0,12.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,24,18,5.0,9.0,14.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,25,10,8.0,10.0,11.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,26,11,8.0,12.0,14.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,27,9,8.0,10.0,13.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,28,8,10.0,10.0,12.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,29,6,6.0,10.0,10.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,30,8,9.0,11.0,11.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,31,7,6.0,14.0,15.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,32,12,8.0,8.0,10.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,33,8,6.0,9.0,10.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,34,19,11.0,11.0,13.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,35,11,10.0,11.0,12.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,36,16,9.0,9.0,9.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,37,11,7.0,10.0,12.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,38,15,12.0,13.0,15.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,39,17,5.0,6.0,9.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,40,16,6.0,11.0,13.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,41,11,4.0,10.0,10.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,42,8,6.0,9.0,10.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,43,10,10.0,13.0,13.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,44,15,9.0,15.0,16.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,45,11,6.0,8.0,11.0,Alarma
+Santa Ana,A09,Diarrea y gastroenteritis,2026,46,12,10.0,11.0,11.0,Brote
+Santa Ana,A09,Diarrea y gastroenteritis,2026,47,9,10.0,11.0,11.0,Éxito
+Santa Ana,A09,Diarrea y gastroenteritis,2026,48,9,7.0,11.0,13.0,Seguridad
+Santa Ana,A09,Diarrea y gastroenteritis,2026,49,13,10.0,11.0,15.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,1,7,11.0,11.0,13.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,2,13,9.0,11.0,12.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,3,9,7.0,13.0,14.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,4,12,12.0,12.0,15.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,5,15,13.0,13.0,13.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,6,11,10.0,12.0,13.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,7,8,10.0,10.0,11.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,8,11,8.0,11.0,12.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,9,7,11.0,14.0,15.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,10,9,8.0,15.0,15.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,11,19,14.0,15.0,16.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,12,12,5.0,11.0,12.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,13,13,14.0,16.0,17.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,14,17,8.0,11.0,11.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,15,13,8.0,14.0,15.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,16,11,11.0,13.0,15.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,17,18,10.0,13.0,14.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,18,8,10.0,11.0,14.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,19,15,11.0,14.0,15.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,20,16,6.0,9.0,12.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,21,6,8.0,10.0,12.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,22,9,9.0,11.0,11.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,23,15,12.0,13.0,15.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,24,15,11.0,14.0,16.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,25,21,6.0,11.0,12.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,26,8,9.0,12.0,13.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,27,9,8.0,13.0,14.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,28,10,8.0,9.0,9.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,29,7,5.0,13.0,14.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,30,14,11.0,11.0,15.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,31,12,6.0,8.0,13.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,32,7,11.0,14.0,15.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,33,9,7.0,9.0,10.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,34,10,9.0,11.0,13.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,35,20,9.0,11.0,12.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,36,14,9.0,10.0,12.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,37,10,5.0,8.0,8.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,38,15,10.0,12.0,13.0,Brote
+Santa Ana,A90,Dengue sin signos de alarma,2026,39,11,6.0,9.0,15.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,40,11,7.0,10.0,12.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,41,15,14.0,16.0,16.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,42,8,9.0,10.0,10.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,43,4,9.0,10.0,10.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,44,16,11.0,12.0,12.0,Brote
 Santa Ana,A90,Dengue sin signos de alarma,2026,45,12,11.0,12.0,13.0,Seguridad
-Santa Ana,A90,Dengue sin signos de alarma,2026,46,8,12.25,15.0,16.25,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,47,12,8.0,11.0,14.0,Alarma
-Santa Ana,A90,Dengue sin signos de alarma,2026,48,13,13.5,14.0,15.75,Éxito
-Santa Ana,A90,Dengue sin signos de alarma,2026,49,10,14.0,17.0,18.5,Éxito
-Santa Ana,A91,Dengue grave,2026,1,12,10.75,12.5,16.25,Seguridad
-Santa Ana,A91,Dengue grave,2026,2,18,10.25,11.0,11.5,Brote
-Santa Ana,A91,Dengue grave,2026,3,11,12.5,13.5,14.25,Éxito
-Santa Ana,A91,Dengue grave,2026,4,9,10.5,13.0,16.75,Éxito
-Santa Ana,A91,Dengue grave,2026,5,13,9.25,10.5,11.75,Brote
-Santa Ana,A91,Dengue grave,2026,6,13,10.25,11.0,11.5,Brote
-Santa Ana,A91,Dengue grave,2026,7,13,11.25,13.0,14.75,Seguridad
-Santa Ana,A91,Dengue grave,2026,8,12,7.5,9.0,11.0,Brote
-Santa Ana,A91,Dengue grave,2026,9,10,12.75,14.0,16.25,Éxito
-Santa Ana,A91,Dengue grave,2026,10,12,7.0,8.5,10.25,Brote
-Santa Ana,A91,Dengue grave,2026,11,5,8.0,10.5,13.75,Éxito
-Santa Ana,A91,Dengue grave,2026,12,13,8.75,9.5,11.25,Brote
-Santa Ana,A91,Dengue grave,2026,13,16,8.0,9.0,10.5,Brote
-Santa Ana,A91,Dengue grave,2026,14,14,9.25,10.0,12.5,Brote
-Santa Ana,A91,Dengue grave,2026,15,5,7.75,10.0,12.5,Éxito
-Santa Ana,A91,Dengue grave,2026,16,8,9.75,10.5,12.5,Éxito
-Santa Ana,A91,Dengue grave,2026,17,19,10.0,12.5,14.0,Brote
-Santa Ana,A91,Dengue grave,2026,18,7,10.0,10.0,10.25,Éxito
-Santa Ana,A91,Dengue grave,2026,19,14,8.75,9.5,10.5,Brote
-Santa Ana,A91,Dengue grave,2026,20,8,9.5,10.0,11.75,Éxito
-Santa Ana,A91,Dengue grave,2026,21,13,9.75,12.0,12.0,Brote
-Santa Ana,A91,Dengue grave,2026,22,7,6.25,8.0,9.75,Seguridad
-Santa Ana,A91,Dengue grave,2026,23,10,10.75,12.0,13.25,Éxito
-Santa Ana,A91,Dengue grave,2026,24,7,9.75,11.5,13.5,Éxito
-Santa Ana,A91,Dengue grave,2026,25,14,7.75,8.0,9.75,Brote
-Santa Ana,A91,Dengue grave,2026,26,11,10.25,11.5,12.0,Seguridad
-Santa Ana,A91,Dengue grave,2026,27,8,10.0,10.5,12.25,Éxito
-Santa Ana,A91,Dengue grave,2026,28,9,11.5,12.0,12.0,Éxito
-Santa Ana,A91,Dengue grave,2026,29,10,9.5,10.0,10.25,Seguridad
-Santa Ana,A91,Dengue grave,2026,30,10,11.75,12.0,12.5,Éxito
-Santa Ana,A91,Dengue grave,2026,31,13,8.75,11.5,13.75,Alarma
-Santa Ana,A91,Dengue grave,2026,32,14,12.0,13.5,14.5,Alarma
-Santa Ana,A91,Dengue grave,2026,33,12,11.5,12.5,13.0,Seguridad
-Santa Ana,A91,Dengue grave,2026,34,8,11.5,12.5,13.75,Éxito
-Santa Ana,A91,Dengue grave,2026,35,11,7.0,9.5,12.0,Alarma
-Santa Ana,A91,Dengue grave,2026,36,9,13.0,15.0,18.5,Éxito
-Santa Ana,A91,Dengue grave,2026,37,6,12.75,14.0,14.5,Éxito
-Santa Ana,A91,Dengue grave,2026,38,13,11.5,14.0,17.0,Seguridad
-Santa Ana,A91,Dengue grave,2026,39,7,15.25,16.5,17.75,Éxito
-Santa Ana,A91,Dengue grave,2026,40,14,11.25,12.5,13.5,Brote
-Santa Ana,A91,Dengue grave,2026,41,16,9.5,10.5,12.75,Brote
-Santa Ana,A91,Dengue grave,2026,42,5,7.25,10.0,14.25,Éxito
-Santa Ana,A91,Dengue grave,2026,43,11,12.0,14.0,15.0,Éxito
-Santa Ana,A91,Dengue grave,2026,44,8,10.75,12.0,13.5,Éxito
-Santa Ana,A91,Dengue grave,2026,45,10,10.5,12.0,14.25,Éxito
-Santa Ana,A91,Dengue grave,2026,46,7,12.25,13.5,14.5,Éxito
-Santa Ana,A91,Dengue grave,2026,47,6,9.0,9.0,9.5,Éxito
-Santa Ana,A91,Dengue grave,2026,48,22,9.0,11.0,13.25,Brote
-Santa Ana,A91,Dengue grave,2026,49,8,10.0,10.5,11.75,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,2,1,,,,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,3,1,1.0,1.0,1.0,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,11,1,1.0,1.0,1.0,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,25,1,1.0,1.0,1.0,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,30,1,,,,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,36,1,1.0,1.0,1.0,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,39,1,,,,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,44,1,1.25,1.5,1.75,Éxito
-Santa Ana,A91,Dengue sin signos de alarma,2026,47,1,,,,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,9,1,,,,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,12,1,3.0,3.0,3.0,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,21,1,,,,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,23,1,1.0,1.0,1.0,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,27,1,,,,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,33,1,1.0,1.0,1.0,Éxito
-Santa Ana,J06.9,Dengue sin signos de alarma,2026,36,1,1.0,1.0,1.0,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,1,9,13.0,14.0,14.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,2,6,8.0,11.5,14.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,3,16,9.5,10.5,11.75,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,4,10,13.75,14.0,14.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,5,9,7.0,8.5,10.75,Alarma
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,6,13,10.25,12.0,14.5,Alarma
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,7,10,10.25,13.0,15.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,8,16,10.0,12.5,15.5,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,9,9,10.75,12.0,14.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,10,8,8.0,8.5,9.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,11,14,5.75,9.0,12.5,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,12,12,12.0,12.5,13.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,13,10,9.25,12.0,15.0,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,14,15,9.0,10.5,13.0,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,15,19,7.75,9.5,11.25,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,16,8,10.75,13.5,14.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,17,14,14.5,16.0,17.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,18,11,12.0,13.5,15.0,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,19,13,9.75,12.0,15.25,Alarma
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,20,12,10.0,10.5,12.0,Alarma
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,21,6,7.75,10.0,12.0,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,22,10,9.5,10.5,11.5,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,23,17,8.5,10.0,15.0,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,24,12,13.0,14.0,15.0,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,25,12,13.0,14.0,14.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,26,16,8.0,10.0,12.25,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,27,11,10.25,11.5,12.75,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,28,10,8.25,10.5,13.25,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,29,13,10.25,11.0,11.5,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,30,8,10.0,11.5,12.5,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,31,13,8.5,9.5,11.5,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,32,15,10.0,10.5,11.75,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,33,6,7.25,8.5,10.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,34,8,8.5,9.5,10.75,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,35,15,8.75,9.5,10.75,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,36,13,8.0,8.0,8.75,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,37,10,9.5,10.0,10.75,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,38,16,11.75,12.0,12.0,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,39,12,9.25,12.5,15.0,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,40,11,13.5,15.0,16.0,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,41,17,9.25,11.0,12.0,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,42,13,10.5,11.0,11.75,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,43,12,7.75,8.0,8.5,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,44,11,10.75,12.5,14.75,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,45,10,9.25,11.0,12.25,Seguridad
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,46,15,8.5,10.0,11.25,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,47,13,9.5,11.0,12.25,Brote
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,48,8,9.75,11.0,12.25,Éxito
-Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,49,12,10.25,11.0,11.5,Brote
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,3,1,,,,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,4,1,1.0,1.0,1.0,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,6,1,1.0,1.0,1.0,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,19,1,1.25,1.5,1.75,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,22,1,1.0,1.0,1.0,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,30,1,,,,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,33,1,1.0,1.0,1.0,Éxito
-Santa Ana,J18.9,Dengue sin signos de alarma,2026,49,1,,,,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,1,15,9.75,10.0,10.5,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,2,5,10.75,12.0,14.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,3,13,9.5,10.0,11.0,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,4,19,9.75,11.0,11.75,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,5,8,12.0,13.5,15.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,6,11,12.75,14.5,15.75,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,7,8,10.75,12.5,14.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,8,13,8.5,9.0,11.5,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,9,6,9.75,11.5,12.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,10,8,11.75,13.0,14.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,11,12,6.75,10.0,13.75,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,12,10,6.75,9.0,10.5,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,13,10,12.0,12.0,12.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,14,12,7.0,8.5,10.75,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,15,19,11.0,11.0,11.25,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,16,12,10.5,11.5,12.0,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,17,7,10.75,12.0,13.75,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,18,7,9.25,12.5,16.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,19,13,12.75,14.5,15.0,Seguridad
-Santa Ana,J18.9,"Neumonía, no especificada",2026,20,19,10.5,13.5,16.0,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,21,7,10.5,11.5,12.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,22,9,12.0,14.0,15.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,23,15,10.0,11.0,12.25,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,24,11,8.0,10.5,12.0,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,25,10,9.25,10.0,10.25,Seguridad
-Santa Ana,J18.9,"Neumonía, no especificada",2026,26,6,7.0,8.0,10.5,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,27,9,9.75,12.0,14.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,28,10,10.0,11.5,12.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,29,15,5.75,7.5,9.25,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,30,8,10.5,11.5,13.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,31,12,8.0,12.0,15.0,Seguridad
-Santa Ana,J18.9,"Neumonía, no especificada",2026,32,14,7.25,11.5,16.25,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,33,14,8.75,10.0,10.0,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,34,5,11.75,13.5,15.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,35,24,9.75,11.5,13.75,Brote
-Santa Ana,J18.9,"Neumonía, no especificada",2026,36,11,8.0,11.0,14.5,Seguridad
-Santa Ana,J18.9,"Neumonía, no especificada",2026,37,7,9.75,10.5,11.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,38,11,8.75,9.5,11.25,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,39,11,12.75,13.0,13.5,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,40,6,12.75,13.5,15.25,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,41,14,10.75,13.5,16.25,Alarma
-Santa Ana,J18.9,"Neumonía, no especificada",2026,42,8,14.25,16.0,16.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,43,11,9.75,13.0,14.0,Seguridad
-Santa Ana,J18.9,"Neumonía, no especificada",2026,44,9,11.25,12.0,12.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,45,11,11.5,13.0,15.75,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,46,7,8.5,10.0,11.75,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,47,6,10.75,13.0,15.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,48,8,8.75,10.5,12.0,Éxito
-Santa Ana,J18.9,"Neumonía, no especificada",2026,49,8,9.0,11.0,14.75,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,46,8,8.0,14.0,16.0,Éxito
+Santa Ana,A90,Dengue sin signos de alarma,2026,47,14,8.0,11.0,14.0,Alarma
+Santa Ana,A90,Dengue sin signos de alarma,2026,48,13,12.0,15.0,15.0,Seguridad
+Santa Ana,A90,Dengue sin signos de alarma,2026,49,11,8.0,18.0,18.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,1,12,10.0,11.0,14.0,Alarma
+Santa Ana,A91,Dengue grave,2026,2,18,8.0,11.0,11.0,Brote
+Santa Ana,A91,Dengue grave,2026,3,11,11.0,13.0,14.0,Éxito
+Santa Ana,A91,Dengue grave,2026,4,9,9.0,11.0,15.0,Éxito
+Santa Ana,A91,Dengue grave,2026,5,13,7.0,10.0,11.0,Brote
+Santa Ana,A91,Dengue grave,2026,6,13,8.0,11.0,11.0,Brote
+Santa Ana,A91,Dengue grave,2026,7,13,9.0,12.0,14.0,Alarma
+Santa Ana,A91,Dengue grave,2026,8,12,6.0,8.0,10.0,Brote
+Santa Ana,A91,Dengue grave,2026,9,10,12.0,13.0,15.0,Éxito
+Santa Ana,A91,Dengue grave,2026,10,12,4.0,8.0,9.0,Brote
+Santa Ana,A91,Dengue grave,2026,11,5,8.0,8.0,13.0,Éxito
+Santa Ana,A91,Dengue grave,2026,12,13,8.0,9.0,10.0,Brote
+Santa Ana,A91,Dengue grave,2026,13,16,8.0,8.0,10.0,Brote
+Santa Ana,A91,Dengue grave,2026,14,14,7.0,10.0,10.0,Brote
+Santa Ana,A91,Dengue grave,2026,15,5,7.0,8.0,12.0,Éxito
+Santa Ana,A91,Dengue grave,2026,16,8,9.0,10.0,11.0,Éxito
+Santa Ana,A91,Dengue grave,2026,17,19,7.0,11.0,14.0,Brote
+Santa Ana,A91,Dengue grave,2026,18,7,10.0,10.0,10.0,Éxito
+Santa Ana,A91,Dengue grave,2026,19,14,8.0,9.0,10.0,Brote
+Santa Ana,A91,Dengue grave,2026,20,8,8.0,10.0,10.0,Éxito
+Santa Ana,A91,Dengue grave,2026,21,13,3.0,12.0,12.0,Brote
+Santa Ana,A91,Dengue grave,2026,22,7,4.0,7.0,9.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,23,10,10.0,11.0,13.0,Éxito
+Santa Ana,A91,Dengue grave,2026,24,7,9.0,10.0,13.0,Éxito
+Santa Ana,A91,Dengue grave,2026,25,14,7.0,8.0,8.0,Brote
+Santa Ana,A91,Dengue grave,2026,26,11,8.0,11.0,12.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,27,8,10.0,10.0,11.0,Éxito
+Santa Ana,A91,Dengue grave,2026,28,9,10.0,12.0,12.0,Éxito
+Santa Ana,A91,Dengue grave,2026,29,10,8.0,10.0,10.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,30,10,11.0,12.0,12.0,Éxito
+Santa Ana,A91,Dengue grave,2026,31,13,5.0,10.0,13.0,Alarma
+Santa Ana,A91,Dengue grave,2026,32,14,9.0,13.0,14.0,Alarma
+Santa Ana,A91,Dengue grave,2026,33,12,10.0,12.0,13.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,34,8,10.0,12.0,13.0,Éxito
+Santa Ana,A91,Dengue grave,2026,35,11,4.0,8.0,11.0,Alarma
+Santa Ana,A91,Dengue grave,2026,36,9,13.0,13.0,17.0,Éxito
+Santa Ana,A91,Dengue grave,2026,37,6,9.0,14.0,14.0,Éxito
+Santa Ana,A91,Dengue grave,2026,38,13,10.0,12.0,16.0,Alarma
+Santa Ana,A91,Dengue grave,2026,39,7,13.0,16.0,17.0,Éxito
+Santa Ana,A91,Dengue grave,2026,40,14,9.0,12.0,13.0,Brote
+Santa Ana,A91,Dengue grave,2026,41,16,8.0,10.0,11.0,Brote
+Santa Ana,A91,Dengue grave,2026,42,5,5.0,8.0,12.0,Éxito
+Santa Ana,A91,Dengue grave,2026,43,11,6.0,14.0,14.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,44,8,10.0,11.0,13.0,Éxito
+Santa Ana,A91,Dengue grave,2026,45,10,9.0,11.0,13.0,Seguridad
+Santa Ana,A91,Dengue grave,2026,46,7,10.0,13.0,14.0,Éxito
+Santa Ana,A91,Dengue grave,2026,47,6,9.0,9.0,9.0,Éxito
+Santa Ana,A91,Dengue grave,2026,48,22,6.0,10.0,12.0,Brote
+Santa Ana,A91,Dengue grave,2026,49,8,10.0,10.0,11.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,1,9,10.0,14.0,14.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,2,6,5.0,9.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,3,16,8.0,10.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,4,10,13.0,14.0,14.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,5,9,7.0,7.0,10.0,Alarma
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,6,13,8.0,11.0,13.0,Alarma
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,7,10,8.0,11.0,15.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,8,16,10.0,10.0,15.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,9,9,10.0,11.0,13.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,10,8,8.0,8.0,9.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,11,14,5.0,6.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,12,12,12.0,12.0,13.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,13,10,7.0,10.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,14,15,9.0,9.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,15,19,7.0,8.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,16,8,4.0,13.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,17,14,13.0,15.0,17.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,18,11,9.0,13.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,19,13,9.0,10.0,14.0,Alarma
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,20,12,10.0,10.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,21,6,7.0,8.0,12.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,22,10,8.0,10.0,11.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,23,17,7.0,9.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,24,12,10.0,14.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,25,12,10.0,14.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,26,16,8.0,8.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,27,11,8.0,11.0,12.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,28,10,6.0,9.0,12.0,Alarma
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,29,13,8.0,11.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,30,8,7.0,11.0,12.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,31,13,7.0,9.0,10.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,32,15,10.0,10.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,33,6,5.0,8.0,9.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,34,8,7.0,9.0,10.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,35,15,8.0,9.0,10.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,36,13,8.0,8.0,8.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,37,10,8.0,10.0,10.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,38,16,11.0,12.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,39,12,7.0,10.0,15.0,Alarma
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,40,11,12.0,14.0,16.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,41,17,7.0,10.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,42,13,9.0,11.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,43,12,7.0,8.0,8.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,44,11,10.0,11.0,14.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,45,10,7.0,10.0,12.0,Seguridad
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,46,15,7.0,9.0,11.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,47,13,8.0,10.0,12.0,Brote
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,48,8,9.0,10.0,12.0,Éxito
+Santa Ana,J06.9,Infección aguda de vías respiratorias,2026,49,12,8.0,11.0,11.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,1,15,9.0,10.0,10.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,2,5,10.0,11.0,13.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,3,13,8.0,10.0,10.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,4,19,6.0,11.0,11.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,5,8,9.0,13.0,14.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,6,11,9.0,14.0,15.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,7,8,10.0,11.0,14.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,8,13,7.0,9.0,9.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,9,6,6.0,11.0,12.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,10,8,11.0,12.0,14.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,11,12,6.0,7.0,13.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,12,10,3.0,8.0,10.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,13,10,12.0,12.0,12.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,14,12,7.0,7.0,10.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,15,19,11.0,11.0,11.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,16,12,9.0,11.0,12.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,17,7,10.0,11.0,13.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,18,7,7.0,10.0,15.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,19,13,9.0,14.0,15.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,20,19,9.0,11.0,16.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,21,7,9.0,11.0,12.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,22,9,9.0,13.0,15.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,23,15,10.0,10.0,12.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,24,11,5.0,9.0,12.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,25,10,7.0,10.0,10.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,26,6,7.0,7.0,9.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,27,9,9.0,10.0,14.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,28,10,7.0,11.0,12.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,29,15,5.0,6.0,9.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,30,8,9.0,11.0,12.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,31,12,5.0,9.0,15.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,32,14,5.0,8.0,15.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,33,14,5.0,10.0,10.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,34,5,11.0,12.0,15.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,35,24,9.0,10.0,13.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,36,11,8.0,8.0,14.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,37,7,9.0,10.0,11.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,38,11,8.0,9.0,10.0,Brote
+Santa Ana,J18.9,"Neumonía, no especificada",2026,39,11,12.0,13.0,13.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,40,6,12.0,13.0,14.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,41,14,10.0,11.0,16.0,Alarma
+Santa Ana,J18.9,"Neumonía, no especificada",2026,42,8,9.0,16.0,16.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,43,11,3.0,12.0,14.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,44,9,9.0,12.0,12.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,45,11,10.0,12.0,14.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,46,7,7.0,9.0,11.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,47,6,10.0,11.0,15.0,Éxito
+Santa Ana,J18.9,"Neumonía, no especificada",2026,48,8,5.0,10.0,11.0,Seguridad
+Santa Ana,J18.9,"Neumonía, no especificada",2026,49,8,9.0,9.0,13.0,Éxito

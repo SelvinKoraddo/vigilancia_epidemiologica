@@ -6,8 +6,8 @@ from fpdf import FPDF
 from sqlalchemy import create_engine
 
 # Configuración de conexión a MySQL
-DB_USER = "root"
-DB_PASS = "1234"
+DB_USER = "user"
+DB_PASS = "password"
 DB_HOST = "localhost"
 DB_PORT = 3306
 DB_NAME = "vigilancia_hospitalaria"
